@@ -1,0 +1,42 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "ok": {
+      "type": "boolean"
+    },
+    "billable": {
+      "type": "boolean"
+    },
+    "connector": {
+      "type": "string"
+    },
+    "state": {
+      "type": "string"
+    },
+    "current_version": {
+      "type": "string"
+    },
+    "error_code": {
+      "type": "string"
+    },
+    "fix_hint": {
+      "type": "string"
+    }
+  },
+  "views": {
+    "results": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "ok",
+          "billable",
+          "connector",
+          "state",
+          "current_version",
+          "error_code",
+          "fix_hint"
+        ]
+      }
+    }
+  }
+}

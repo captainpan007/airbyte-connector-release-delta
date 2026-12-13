@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "wrangler.toml: local-only D1 binding, production deploy blocked until replaced"
+  ],
+  "commands": [
+    {
+      "folder": ".",
+      "command": "npm run typecheck",
+      "exit": 0,
+      "stdout": "\n> airbyte-connector-release-delta@0.1.0 typecheck\n> tsc --noEmit\n\n",
+      "stderr": "npm warn Unknown env config \"http-proxy\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n"
+    },
+    {
+      "folder": ".",
+      "command": "npm test",
+      "exit": 0,
+      "stdout": "\n> airbyte-connector-release-delta@0.1.0 test\n> vitest run\n\nProxy environment variables detected. We'll use your proxy for fetch requests.\n\n RUN  v3.2.7 <project>\n\n[vpw:debug] Adding `enable_nodejs_tty_module` compatibility flag during tests as this feature is needed to support the Vitest runner.\n[vpw:debug] Adding `enable_nodejs_fs_module` compatibility flag during tests as this feature is needed to support the Vitest runner.\n[vpw:debug] Adding `enable_nodejs_http_modules` compatibility flag during tests as this feature is needed to support the Vitest runner.\n[vpw:debug] Adding `enable_nodejs_perf_hooks_module` compatibility flag during tests as this feature is needed to support the Vitest runner.\n[vpw:info] Starting isolated runtimes for vitest.config.ts...\n ✓ test/worker.test.ts (51 tests) 812ms\n\n Test Files  1 passed (1)\n      Tests  51 passed (51)\n   Start at  19:14:24\n   Duration  1.88s (transform 92ms, setup 0ms, collect 452ms, tests 812ms, environment 1ms, prepare 140ms)\n\n[vpw:debug] Shutting down runtimes...\n[vpw:debug] Disposing remote proxy sessions...\n",
+      "stderr": "npm warn Unknown env config \"http-proxy\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n"
+    },
+    {
+      "folder": "apify-wrapper",
+      "command": "npm run typecheck",
+      "exit": 0,
+      "stdout": "\n> airbyte-connector-release-delta-apify-wrapper@0.1.0 typecheck\n> tsc --noEmit\n\n",
+      "stderr": "npm warn Unknown env config \"http-proxy\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n"
+    },
+    {
+      "folder": "apify-wrapper",
+      "command": "npm run build",
+      "exit": 0,
+      "stdout": "\n> airbyte-connector-release-delta-apify-wrapper@0.1.0 build\n> tsc\n\n",
+      "stderr": "npm warn Unknown env config \"http-proxy\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n"
+    }
+  ]
+}

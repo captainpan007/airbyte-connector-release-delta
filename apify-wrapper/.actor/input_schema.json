@@ -1,0 +1,29 @@
+{
+  "title": "Airbyte connector release check",
+  "description": "Check one public source connector against the caller\u2019s private watch baseline.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "connector": {
+      "title": "Airbyte source connector",
+      "description": "Published source identifier, such as source-shopify.",
+      "type": "string",
+      "editor": "textfield",
+      "pattern": "^source-[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "maxLength": 64
+    },
+    "watch_key": {
+      "title": "Private watch key",
+      "description": "Reuse the same randomly generated lowercase UUID v4 for this connector.",
+      "type": "string",
+      "editor": "textfield",
+      "minLength": 36,
+      "maxLength": 36
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "connector",
+    "watch_key"
+  ]
+}

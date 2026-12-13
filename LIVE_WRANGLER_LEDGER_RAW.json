@@ -1,0 +1,40 @@
+[
+  {
+    "results": [
+      {
+        "attempts": 22,
+        "billable": 0,
+        "charged": 0,
+        "errors": 22,
+        "error_charges": 0
+      }
+    ],
+    "success": true,
+    "meta": {
+      "duration": 1
+    }
+  },
+  {
+    "results": [
+      {
+        "scopes": 0,
+        "used_count": 0
+      }
+    ],
+    "success": true,
+    "meta": {
+      "duration": 0
+    }
+  },
+  {
+    "results": [
+      {
+        "watches": 0
+      }
+    ],
+    "success": true,
+    "meta": {
+      "duration": 0
+    }
+  }
+]

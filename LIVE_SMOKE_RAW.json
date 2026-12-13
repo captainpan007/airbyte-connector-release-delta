@@ -1,0 +1,465 @@
+{
+  "mode": "--dispatch",
+  "observed_at": "2026-12-10T10:13:20.657Z",
+  "targets": 10,
+  "all": [
+    {
+      "round": 1,
+      "connector": "source-postgres",
+      "status": 200,
+      "elapsed_ms": 2923,
+      "bytes": 326,
+      "est_tokens": 82,
+      "ok": true,
+      "billable": true,
+      "state": "baseline",
+      "error": null
+    },
+    {
+      "round": 1,
+      "connector": "source-mysql",
+      "status": 200,
+      "elapsed_ms": 2910,
+      "bytes": 434,
+      "est_tokens": 109,
+      "ok": true,
+      "billable": true,
+      "state": "baseline",
+      "error": null
+    },
+    {
+      "round": 1,
+      "connector": "source-mssql",
+      "status": 200,
+      "elapsed_ms": 185,
+      "bytes": 774,
+      "est_tokens": 194,
+      "ok": true,
+      "billable": true,
+      "state": "baseline",
+      "error": null
+    },
+    {
+      "round": 1,
+      "connector": "source-stripe",
+      "status": 200,
+      "elapsed_ms": 180,
+      "bytes": 890,
+      "est_tokens": 223,
+      "ok": true,
+      "billable": true,
+      "state": "baseline",
+      "error": null
+    },
+    {
+      "round": 1,
+      "connector": "source-shopify",
+      "status": 200,
+      "elapsed_ms": 211,
+      "bytes": 1120,
+      "est_tokens": 280,
+      "ok": true,
+      "billable": true,
+      "state": "baseline",
+      "error": null
+    },
+    {
+      "round": 1,
+      "connector": "source-salesforce",
+      "status": 200,
+      "elapsed_ms": 168,
+      "bytes": 330,
+      "est_tokens": 83,
+      "ok": true,
+      "billable": true,
+      "state": "baseline",
+      "error": null
+    },
+    {
+      "round": 1,
+      "connector": "source-github",
+      "status": 200,
+      "elapsed_ms": 162,
+      "bytes": 434,
+      "est_tokens": 109,
+      "ok": true,
+      "billable": true,
+      "state": "baseline",
+      "error": null
+    },
+    {
+      "round": 1,
+      "connector": "source-s3",
+      "status": 200,
+      "elapsed_ms": 178,
+      "bytes": 541,
+      "est_tokens": 136,
+      "ok": true,
+      "billable": true,
+      "state": "baseline",
+      "error": null
+    },
+    {
+      "round": 1,
+      "connector": "source-google-sheets",
+      "status": 200,
+      "elapsed_ms": 172,
+      "bytes": 336,
+      "est_tokens": 84,
+      "ok": true,
+      "billable": true,
+      "state": "baseline",
+      "error": null
+    },
+    {
+      "round": 1,
+      "connector": "source-zendesk-support",
+      "status": 200,
+      "elapsed_ms": 202,
+      "bytes": 908,
+      "est_tokens": 227,
+      "ok": true,
+      "billable": true,
+      "state": "baseline",
+      "error": null
+    },
+    {
+      "round": 2,
+      "connector": "source-postgres",
+      "status": 200,
+      "elapsed_ms": 159,
+      "bytes": 331,
+      "est_tokens": 83,
+      "ok": true,
+      "billable": true,
+      "state": "unchanged",
+      "error": null
+    },
+    {
+      "round": 2,
+      "connector": "source-mysql",
+      "status": 200,
+      "elapsed_ms": 205,
+      "bytes": 327,
+      "est_tokens": 82,
+      "ok": true,
+      "billable": true,
+      "state": "unchanged",
+      "error": null
+    },
+    {
+      "round": 2,
+      "connector": "source-mssql",
+      "status": 200,
+      "elapsed_ms": 161,
+      "bytes": 323,
+      "est_tokens": 81,
+      "ok": true,
+      "billable": true,
+      "state": "unchanged",
+      "error": null
+    },
+    {
+      "round": 2,
+      "connector": "source-stripe",
+      "status": 200,
+      "elapsed_ms": 203,
+      "bytes": 325,
+      "est_tokens": 82,
+      "ok": true,
+      "billable": true,
+      "state": "unchanged",
+      "error": null
+    },
+    {
+      "round": 2,
+      "connector": "source-shopify",
+      "status": 200,
+      "elapsed_ms": 165,
+      "bytes": 327,
+      "est_tokens": 82,
+      "ok": true,
+      "billable": true,
+      "state": "unchanged",
+      "error": null
+    },
+    {
+      "round": 2,
+      "connector": "source-salesforce",
+      "status": 200,
+      "elapsed_ms": 169,
+      "bytes": 335,
+      "est_tokens": 84,
+      "ok": true,
+      "billable": true,
+      "state": "unchanged",
+      "error": null
+    },
+    {
+      "round": 2,
+      "connector": "source-github",
+      "status": 200,
+      "elapsed_ms": 217,
+      "bytes": 325,
+      "est_tokens": 82,
+      "ok": true,
+      "billable": true,
+      "state": "unchanged",
+      "error": null
+    },
+    {
+      "round": 2,
+      "connector": "source-s3",
+      "status": 200,
+      "elapsed_ms": 211,
+      "bytes": 319,
+      "est_tokens": 80,
+      "ok": true,
+      "billable": true,
+      "state": "unchanged",
+      "error": null
+    },
+    {
+      "round": 2,
+      "connector": "source-google-sheets",
+      "status": 200,
+      "elapsed_ms": 209,
+      "bytes": 341,
+      "est_tokens": 86,
+      "ok": true,
+      "billable": true,
+      "state": "unchanged",
+      "error": null
+    },
+    {
+      "round": 2,
+      "connector": "source-zendesk-support",
+      "status": 200,
+      "elapsed_ms": 204,
+      "bytes": 343,
+      "est_tokens": 86,
+      "ok": true,
+      "billable": true,
+      "state": "unchanged",
+      "error": null
+    },
+    {
+      "round": 0,
+      "connector": "source-nonexistent-smoke-validation",
+      "status": 404,
+      "elapsed_ms": 211,
+      "bytes": 200,
+      "est_tokens": 50,
+      "ok": false,
+      "billable": false,
+      "state": null,
+      "error": "UPSTREAM_NOT_FOUND"
+    },
+    {
+      "round": 0,
+      "connector": "https://public.example",
+      "status": 400,
+      "elapsed_ms": 5,
+      "bytes": 153,
+      "est_tokens": 39,
+      "ok": false,
+      "billable": false,
+      "state": null,
+      "error": "INVALID_INPUT"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-mysql/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 3992,
+      "elapsed_ms": 2861,
+      "sha256": "e43899a5d64ffa2665ceed17f54e5dba49efb38e943bfcdd8fa22ac821fb79b0",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-postgres/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 3743,
+      "elapsed_ms": 2876,
+      "sha256": "ec002b4366020114ef818649004ae78c6d44fbe1b70b7002d69129152791adad",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-stripe/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 7293,
+      "elapsed_ms": 154,
+      "sha256": "c819ec7b87a347c7542185df2bb4d2698054ea86119bfb214f32377d38761ef6",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-mssql/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 4658,
+      "elapsed_ms": 158,
+      "sha256": "58c3e20b66ca0bac89bb072976205677c8d16b7307a0c8be3cb708d03ac80134",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-salesforce/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 4070,
+      "elapsed_ms": 154,
+      "sha256": "ade7715659e80069f54e444c8dd67846e1315252c22d221cc23d475a30ad699f",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-shopify/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 8837,
+      "elapsed_ms": 198,
+      "sha256": "4857c69071dd61d6f1dd7784d77103602f8bb80b1b8a6db4d2e54cced2a82a4f",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-github/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 4669,
+      "elapsed_ms": 151,
+      "sha256": "9b9c45a1667c878361e4cba80e32a4e207c08b34879de351a2f98686777bf08f",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-s3/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 14681,
+      "elapsed_ms": 162,
+      "sha256": "d5df5b47e4cae36f7dd6cd716598299d966fbfd49ba357929d5247b9461eb8ac",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-google-sheets/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 3193,
+      "elapsed_ms": 159,
+      "sha256": "93ef1fc4b44b240cccbba6d2ea070ef81054cce02a1a465d2ebed19908852ff1",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-zendesk-support/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 5801,
+      "elapsed_ms": 190,
+      "sha256": "e0d564f60aeabf741ee47388647215f207f597f83081b0c04cd175f4a5ee130f",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-postgres/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 3743,
+      "elapsed_ms": 150,
+      "sha256": "ec002b4366020114ef818649004ae78c6d44fbe1b70b7002d69129152791adad",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-mysql/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 3992,
+      "elapsed_ms": 193,
+      "sha256": "e43899a5d64ffa2665ceed17f54e5dba49efb38e943bfcdd8fa22ac821fb79b0",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-mssql/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 4658,
+      "elapsed_ms": 151,
+      "sha256": "58c3e20b66ca0bac89bb072976205677c8d16b7307a0c8be3cb708d03ac80134",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-stripe/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 7293,
+      "elapsed_ms": 192,
+      "sha256": "c819ec7b87a347c7542185df2bb4d2698054ea86119bfb214f32377d38761ef6",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-shopify/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 8837,
+      "elapsed_ms": 152,
+      "sha256": "4857c69071dd61d6f1dd7784d77103602f8bb80b1b8a6db4d2e54cced2a82a4f",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-salesforce/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 4070,
+      "elapsed_ms": 155,
+      "sha256": "ade7715659e80069f54e444c8dd67846e1315252c22d221cc23d475a30ad699f",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-s3/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 14681,
+      "elapsed_ms": 190,
+      "sha256": "d5df5b47e4cae36f7dd6cd716598299d966fbfd49ba357929d5247b9461eb8ac",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-github/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 4669,
+      "elapsed_ms": 194,
+      "sha256": "9b9c45a1667c878361e4cba80e32a4e207c08b34879de351a2f98686777bf08f",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-zendesk-support/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 5801,
+      "elapsed_ms": 188,
+      "sha256": "e0d564f60aeabf741ee47388647215f207f597f83081b0c04cd175f4a5ee130f",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-google-sheets/latest/metadata.yaml",
+      "status": 200,
+      "bytes": 3193,
+      "elapsed_ms": 193,
+      "sha256": "93ef1fc4b44b240cccbba6d2ea070ef81054cce02a1a465d2ebed19908852ff1",
+      "type": "application/yaml"
+    },
+    {
+      "url": "https://connectors.airbyte.com/files/metadata/airbyte/source-nonexistent-smoke-validation/latest/metadata.yaml",
+      "status": 404,
+      "bytes": 129,
+      "elapsed_ms": 203,
+      "sha256": "bbdebe1828234259a425a9f31449f3a3780ec45bacf9a48e4cf4d9386a0c97d0",
+      "type": "application/xml; charset=UTF-8"
+    }
+  ],
+  "ledger": {
+    "usage": {
+      "attempts": 22,
+      "billable": 20,
+      "charged": 20,
+      "errors": 2,
+      "error_charges": 0
+    },
+    "quota": {
+      "scopes": 1,
+      "used_count": 20
+    },
+    "state": {
+      "watches": 10
+    }
+  },
+  "ledger_expectation": {
+    "success": 20,
+    "failures": 2
+  },
+  "reconciled": true,
+  "successful_second_avg_ms": 190,
+  "successful_second_avg_bytes": 330,
+  "successful_second_avg_tokens": 83
+}

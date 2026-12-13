@@ -1,0 +1,10 @@
+{
+  "events": [
+    {
+      "name": "airbyte-release-check",
+      "title": "Validated public Airbyte release check",
+      "description": "One event only after a strict success and billable response is recorded.",
+      "priceUsd": 0.02
+    }
+  ]
+}

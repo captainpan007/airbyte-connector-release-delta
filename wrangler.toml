@@ -1,0 +1,15 @@
+name = "airbyte-connector-release-delta"
+main = "src/index.ts"
+compatibility_date = "2025-05-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "airbyte-connector-release-delta-db"
+database_id = "cc2ed72c-ac5d-42a3-8837-f89bc1b5c59d"
+migrations_dir = "migrations"
+
+[vars]
+ENABLE_X402 = "false"
+MCP_ALLOWED_ORIGINS = ""

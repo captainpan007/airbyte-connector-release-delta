@@ -1,0 +1,7 @@
+{
+  "name": "airbyte-connector-release-delta",
+  "description": "Check published Airbyte connector release revisions and migration deadlines.",
+  "domain": "https://airbyte-connector-release-delta.xiongmaopan7.workers.dev",
+  "apifyEvent": "airbyte-release-check",
+  "version": "0.1.0"
+}

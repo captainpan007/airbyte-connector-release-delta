@@ -1,0 +1,7 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Release check data",
+  "properties": {
+    "dataset":{"type":"string","title":"Result dataset","template":"{{links.apiDefaultDatasetUrl}}/items"}
+  }
+}

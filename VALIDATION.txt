@@ -1,0 +1,78 @@
+> airbyte-connector-release-delta@0.1.0 typecheck
+> tsc --noEmit
+
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> airbyte-connector-release-delta@0.1.0 test
+> vitest run
+
+Proxy environment variables detected. We'll use your proxy for fetch requests.
+
+ RUN  v3.2.7 <project>
+
+[vpw:debug] Adding `enable_nodejs_tty_module` compatibility flag during tests as this feature is needed to support the Vitest runner.
+[vpw:debug] Adding `enable_nodejs_fs_module` compatibility flag during tests as this feature is needed to support the Vitest runner.
+[vpw:debug] Adding `enable_nodejs_http_modules` compatibility flag during tests as this feature is needed to support the Vitest runner.
+[vpw:debug] Adding `enable_nodejs_perf_hooks_module` compatibility flag during tests as this feature is needed to support the Vitest runner.
+[vpw:info] Starting isolated runtimes for vitest.config.ts...
+ ✓ test/worker.test.ts (51 tests) 817ms
+
+ Test Files  1 passed (1)
+      Tests  51 passed (51)
+   Start at  19:14:10
+   Duration  1.96s (transform 107ms, setup 0ms, collect 486ms, tests 817ms, environment 0ms, prepare 134ms)
+
+[vpw:debug] Shutting down runtimes...
+[vpw:debug] Disposing remote proxy sessions...
+
+> airbyte-connector-release-delta-apify-wrapper@0.1.0 typecheck
+> tsc --noEmit
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> airbyte-connector-release-delta-apify-wrapper@0.1.0 build
+> tsc
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> airbyte-connector-release-delta-apify-wrapper@0.1.0 test
+> npm run build && node --test test/*.test.mjs
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> airbyte-connector-release-delta-apify-wrapper@0.1.0 build
+> tsc
+
+✔ strictly verified success yields exactly one explicit charge after storage (8.378393ms)
+✔ failed Worker result never charges (0.894079ms)
+✔ nonbillable response to billable-only actor never charges (0.662296ms)
+✔ string booleans never charges (0.572449ms)
+✔ mismatching connector never charges (0.699095ms)
+✔ untrusted source link never charges (1.465527ms)
+✔ untyped delta never charges (0.647589ms)
+✔ HTTP error with tampered bools never charges (0.633402ms)
+✔ HTML never charges (0.670562ms)
+✔ null JSON never charges (0.65295ms)
+✔ malformed JSON never charges (0.566357ms)
+✔ oversized response never charges (0.50884ms)
+✔ network exception never charges (0.352848ms)
+✔ upstream deadline aborts even an uncooperative transport without charging (10.179587ms)
+✔ invalid inputs never contact Worker or charge API (0.32155ms)
+✔ dataset failure precludes charge (0.483352ms)
+✔ a lost charge acknowledgement is not silently replayed (0.397202ms)
+✔ a charge limit is distinguished from confirmed payment (0.40696ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 126.946349
+
+Exit: root typecheck/test 0; apify-wrapper typecheck/build/test 0.
